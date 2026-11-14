@@ -2,10 +2,6 @@
 
 ### Explainable Detection and Correction of Unsupported Causal Links in Multi-Source Retrieval-Augmented Generation (RAG) Systems
 
-[![Status](https://img.shields.io/badge/status-active%20development-yellow)]()
-[![Course](https://img.shields.io/badge/course-BITE308L-blue)]()
-[![Institution](https://img.shields.io/badge/VIT-Fall%202026--27-blueviolet)]()
-
 ---
 
 ## Team
