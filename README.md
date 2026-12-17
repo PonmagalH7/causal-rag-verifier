@@ -6,10 +6,10 @@
 
 ## Team
 
-| Name | Register Number | Track |
-|---|---|---|
-| **Ponmagal H** | 24BIT0433 | [Track B — Retrieval, Verification & Correction](docs/track-b-ponmagal.md) |
-| **Deeksha P** | 24BIT0483 | [Track A — Extraction, Classification & Explanation](docs/track-a-deeksha.md) |
+| Name | Track |
+|---|---|
+| **Ponmagal H** | [Track B — Retrieval, Verification & Correction](docs/track-b-ponmagal.md) |
+| **Deeksha P** | [Track A — Extraction, Classification & Explanation](docs/track-a-deeksha.md) |
 
 
 ---
@@ -133,14 +133,10 @@ python src/evaluation/real_data_eval.py
 - No direct baseline comparison yet against RAGTruth/Bi'an/ReDeEP/MADAM-RAG
 - Correction module (FLAN-T5-base, free/local) underperforms specifically on Contradicted claims — a model-capacity limitation, not a design flaw
 
-Full remaining-work roadmap: **[docs/remaining_work.md](docs/remaining_work.md)**
 
 ---
 
-## Intended Outcome
 
-This project is being developed toward submission as a conference paper and/or provisional patent application. See [docs/results_log.md](docs/results_log.md) for the methodology and findings supporting either path.
 
-## License
-TBD (to be added prior to publication/patent filing)
+
 
